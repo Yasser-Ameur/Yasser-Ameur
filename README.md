@@ -1,15 +1,87 @@
 # Yasser Ameur
 
-I build search, messaging and workflow systems, and fix bugs in open source libraries such as Pillow, anyio and Logfire. Computer science at EPFL, from Casablanca, living in Lausanne.
+I build a coding agent, a search engine, an event broker and a workflow engine, and fix bugs in open source libraries such as Pillow, anyio and Logfire. Computer science at EPFL, from Casablanca, living in Lausanne.
 
 [yasserameur.me](https://yasserameur.me/) · [LinkedIn](https://linkedin.com/in/yasser-ameur) · [Email](mailto:yasserameur.dev@gmail.com)
+
+## Omnix
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Yasser-Ameur/Omnix"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yasser-Ameur/Omnix/main/assets/readme/hero-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yasser-Ameur/Omnix/main/assets/readme/hero-light.png"><img src="https://raw.githubusercontent.com/Yasser-Ameur/Omnix/main/assets/readme/hero-dark.png" alt="The Omnix desktop app after a finished turn: the prompt, the approvals given and the diffs to two files" width="100%"></picture></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Yasser-Ameur/Omnix-Bots"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yasser-Ameur/Omnix-Bots/main/assets/readme/hero-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yasser-Ameur/Omnix-Bots/main/assets/readme/hero-light.png"><img src="https://raw.githubusercontent.com/Yasser-Ameur/Omnix-Bots/main/assets/readme/hero-dark.png" alt="Omnix with the Bots tab: a roster of named bots, one bot chat open and its weekday routine" width="100%"></picture></a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[Omnix](https://github.com/Yasser-Ameur/Omnix)** is a coding agent you run on your own machine, with your own API keys or local models, from a terminal client or a desktop app. It is written in Rust. A rate limited model hands the turn to the next one in your route, every run is a log you can list, resume and replay offline, and commands run inside an OS sandbox that reports how much of its mode your platform enforces.
+
+</td>
+<td valign="top">
+
+**[Omnix Bots](https://github.com/Yasser-Ameur/Omnix-Bots)** is a plugin that turns Claude Code agent files into named bots with their own chats, group rooms of 2 to 6 bots and scheduled routines. No model picks who speaks next in a room: mentions, passes and a budget of rounds per message do.
+
+</td>
+</tr>
+</table>
+
+## Systems I built
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Yasser-Ameur/minigoogle"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yasser-Ameur/minigoogle/master/assets/hero-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yasser-Ameur/minigoogle/master/assets/hero-light.png"><img src="https://raw.githubusercontent.com/Yasser-Ameur/minigoogle/master/assets/hero-dark.png" alt="MiniGoogle results page for the query http caching semantics" width="100%"></picture></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Yasser-Ameur/pulse"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yasser-Ameur/pulse/master/assets/bench-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yasser-Ameur/pulse/master/assets/bench-light.png"><img src="https://raw.githubusercontent.com/Yasser-Ameur/pulse/master/assets/bench-dark.png" alt="Bar chart of publish throughput, Pulse against NATS JetStream at concurrency 1, 8 and 32" width="100%"></picture></a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[MiniGoogle](https://github.com/Yasser-Ameur/minigoogle)**: a search engine in Java 21, crawler to cluster, with no Lucene or Elasticsearch. Hybrid ranking beats its own BM25 by 49.4% NDCG@10 on the full TREC-COVID corpus (171,332 documents, 50 queries); deferring snippets cut the ranking stage from 1.21 s to 10.42 ms at 5,000 candidates.
+
+</td>
+<td valign="top">
+
+**[Pulse](https://github.com/Yasser-Ameur/pulse)**: a single node event broker in Go with a durable checksummed log. One run on one machine, fsync on every batch: 235 to 282 messages per second against 266 to 356 for NATS JetStream, at concurrency 1 to 32.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Yasser-Ameur/flow-os"><img src="https://raw.githubusercontent.com/Yasser-Ameur/flow-os/main/docs/assets/hero-dark.png" alt="The FlowOS workflow editor with a six node order gate graph" width="100%"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Project-Nexus-YR/XYZZY"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Project-Nexus-YR/XYZZY/main/site/assets/screenshot-hero-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Project-Nexus-YR/XYZZY/main/site/assets/screenshot-hero-light.png"><img src="https://raw.githubusercontent.com/Project-Nexus-YR/XYZZY/main/site/assets/screenshot-hero-dark.png" alt="An XYZZY workspace channel where a team weighs payment providers with two AI agents" width="100%"></picture></a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[FlowOS](https://github.com/Yasser-Ameur/flow-os)**: workflow automation that resumes a run after its worker dies. Its fault injection suite kills Redis and PostgreSQL mid run: a stock Redis (snapshots only, no append only file) loses about a third of acknowledged jobs, the configured one loses none.
+
+</td>
+<td valign="top">
+
+**[XYZZY](https://github.com/Project-Nexus-YR/XYZZY)**: a workspace where a team makes a technical decision with AI agents and keeps the record ([live demo](https://xyzzy.yasserameur-dev.workers.dev/)). Reloading a 600 message room went from 610 read cursor requests, 514 of them rate limited, to fewer than 10.
+
+</td>
+</tr>
+</table>
+
+Also: [Reach](https://github.com/Yasser-Ameur/reach), which lets an AI agent drive one Windows app at a time under per app grants; [NEXUS](https://github.com/Project-Nexus-YR/NEXUS), [Atlas](https://github.com/Project-Nexus-YR/Atlas), [NotiFly](https://github.com/Yasser-Ameur/notifly) and [myAI](https://github.com/Yasser-Ameur/myAI).
 
 ## Open source
 
 I read library code until something does not add up, reproduce it, and send a small fix with a test.
 
 <!-- merged:start -->
-**71 pull requests merged into 21 projects**, counted from GitHub every day.
+**72 pull requests merged into 22 projects**, counted from GitHub every day.
 
 | Project | Merged |
 |---|---|
@@ -23,11 +95,11 @@ I read library code until something does not add up, reproduce it, and send a sm
 
 Latest:
 
+- 2026-12-04 · [dart-lang/tools#2957](https://github.com/dart-lang/tools/pull/2957) · [pubspec_parse] Fix HostedDetails equality and hashCode for objects without a name
 - 2026-12-03 · [BrianPugh/cyclopts#1118](https://github.com/BrianPugh/cyclopts/pull/1118) · fix: keep the function default when a count flag is absent
 - 2026-12-03 · [BrianPugh/cyclopts#1115](https://github.com/BrianPugh/cyclopts/pull/1115) · fix: keep the value of pydantic fields declared with an alias
 - 2026-12-02 · [aio-libs/yarl#2035](https://github.com/aio-libs/yarl/pull/2035) · Order URLs with an empty path the way they compare equal
 - 2026-12-01 · [simolus3/drift#3922](https://github.com/simolus3/drift/pull/3922) · Parse CASE operands that are not a single term in sqlparser
-- 2026-12-01 · [simolus3/drift#3919](https://github.com/simolus3/drift/pull/3919) · Infer COLLATE expressions from their operand in sqlparser
 <!-- merged:end -->
 
 A few of them:
@@ -37,15 +109,6 @@ A few of them:
 - **[Tortoise ORM](https://github.com/tortoise/tortoise-orm/pull/2423)**: with time zone support on, a datetime built from a Unix timestamp was stored off by the gap between the server's time zone and the configured one.
 - **[Pillow](https://github.com/python-pillow/Pillow/pull/10677)**: an animated WebP lost a frame's duration after seeking away and back.
 - **[Flame](https://github.com/flame-engine/flame/pull/4254)**: a hitbox removed in the same tick it moved kept colliding, because the QuadTree put it back.
-
-## Systems I built
-
-- **[MiniGoogle](https://github.com/Yasser-Ameur/minigoogle)**: a search engine in Java 21, crawler to cluster, with no Lucene or Elasticsearch. Hybrid ranking beats its own BM25 by 49.4% NDCG@10 on the full TREC-COVID corpus (171,332 documents, 50 queries); deferring snippets cut the ranking stage from 1.21 s to 10.42 ms at 5,000 candidates.
-- **[Pulse](https://github.com/Yasser-Ameur/pulse)**: a single node event broker in Go with a durable checksummed log. One run on one machine, fsync on every batch: 235 to 282 messages per second against 266 to 356 for NATS JetStream, at concurrency 1 to 32.
-- **[FlowOS](https://github.com/Yasser-Ameur/flow-os)**: workflow automation that resumes a run after its worker dies. Its fault injection suite kills Redis and PostgreSQL mid run: a stock Redis (snapshots only, no append only file) loses about a third of acknowledged jobs, the configured one loses none.
-- **[XYZZY](https://github.com/Project-Nexus-YR/XYZZY)**: a workspace where a team makes a technical decision with AI agents and keeps the record ([live demo](https://xyzzy.yasserameur-dev.workers.dev/)). Reloading a 600 message room went from 610 read cursor requests, 514 of them rate limited, to fewer than 10.
-
-Also: [Reach](https://github.com/Yasser-Ameur/reach), which lets an AI agent drive one Windows app at a time under per app grants; [NEXUS](https://github.com/Project-Nexus-YR/NEXUS), [Atlas](https://github.com/Project-Nexus-YR/Atlas), [NotiFly](https://github.com/Yasser-Ameur/notifly) and [myAI](https://github.com/Yasser-Ameur/myAI).
 
 ## Elsewhere
 

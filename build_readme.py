@@ -4,8 +4,9 @@ Output: README.md, the text between the `<!-- merged:start -->` and
 `<!-- merged:end -->` markers. Everything else in the file is hand written.
 
 It asks the GitHub search API for every merged pull request this account
-opened in a repository it does not own, groups them by repository and prints
-plain markdown: no image, no third party service, nothing that can break.
+opened in a repository it does not own, groups them by repository, reads each
+repository's star count and prints every project as plain markdown: no image,
+no third party service, nothing that can break.
 
 Run it locally with a token in the environment:
     GITHUB_TOKEN=$(gh auth token) python build_readme.py
@@ -31,9 +32,36 @@ OWN = ("Yasser-Ameur", "Project-Nexus-YR", "SwEnt-FestivAR", "FlowerYes")
 # the repositories named awesome-*; a title filter would also drop real work
 # such as "Add ReadStartTime to TraceBatchQueryData", so there is none.
 SKIP_REPO = re.compile(r"/awesome[-_]", re.IGNORECASE)
-TOP = 5  # repositories shown in the table
-LATEST = 5  # most recent merges listed under it
+LATEST = 5  # most recent merges listed under the table
 START, END = "<!-- merged:start -->", "<!-- merged:end -->"
+
+
+def get(url: str, token: str) -> dict:
+    request = urllib.request.Request(
+        url,
+        headers={
+            "Accept": "application/vnd.github+json",
+            "Authorization": f"Bearer {token}",
+            "User-Agent": "profile-readme",
+        },
+    )
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return json.load(response)
+
+
+def stars(repos: list[str], token: str) -> dict[str, int]:
+    """The star count of each repository, so a reader can weigh the projects."""
+    return {
+        repo: get(f"https://api.github.com/repos/{repo}", token)["stargazers_count"]
+        for repo in repos
+    }
+
+
+def short(count: int) -> str:
+    """1234 as 1.2k, 92900 as 92.9k, 950 as 950."""
+    if count < 1000:
+        return str(count)
+    return f"{count / 1000:.1f}".rstrip("0").rstrip(".") + "k"
 
 
 def search(query: str, token: str) -> list[dict]:
@@ -43,16 +71,7 @@ def search(query: str, token: str) -> list[dict]:
         url = "https://api.github.com/search/issues?" + urllib.parse.urlencode(
             {"q": query, "per_page": 100, "page": page, "sort": "updated"}
         )
-        request = urllib.request.Request(
-            url,
-            headers={
-                "Accept": "application/vnd.github+json",
-                "Authorization": f"Bearer {token}",
-                "User-Agent": "profile-readme",
-            },
-        )
-        with urllib.request.urlopen(request, timeout=30) as response:
-            answer = json.load(response)
+        answer = get(url, token)
         if answer.get("incomplete_results"):
             # A partial answer would print a lower count than the truth.
             raise SystemExit(
@@ -86,11 +105,15 @@ def merged_upstream(token: str) -> list[dict]:
     return rows
 
 
-def render(rows: list[dict]) -> str:
+def render(rows: list[dict], starred: dict[str, int]) -> str:
     if not rows:
         raise SystemExit("no merged pull requests found: refusing to blank the section")
     per_repo = Counter(row["repo"] for row in rows)
-    ranked = sorted(per_repo.items(), key=lambda pair: (-pair[1], pair[0].lower()))
+    # Every project, most merges first, the larger project first on a tie.
+    ranked = sorted(
+        per_repo.items(),
+        key=lambda pair: (-pair[1], -starred[pair[0]], pair[0].lower()),
+    )
 
     def link(repo: str) -> str:
         query = urllib.parse.quote(f"is:pr is:merged author:{USER}")
@@ -102,10 +125,12 @@ def render(rows: list[dict]) -> str:
             "counted from GitHub every day."
         ),
         "",
-        "| Project | Merged |",
-        "|---|---|",
+        "| Project | Stars | Merged |",
+        "|---|--:|--:|",
     ]
-    lines += [f"| {link(repo)} | {count} |" for repo, count in ranked[:TOP]]
+    lines += [
+        f"| {link(repo)} | {short(starred[repo])} | {count} |" for repo, count in ranked
+    ]
     everything = urllib.parse.quote(
         f"is:pr is:merged author:{USER} " + " ".join(f"-user:{owner}" for owner in OWN)
     )
@@ -134,7 +159,8 @@ def main() -> int:
     if START not in text or END not in text:
         print("markers not found in README.md", file=sys.stderr)
         return 2
-    block = render(merged_upstream(token))
+    rows = merged_upstream(token)
+    block = render(rows, stars(sorted({row["repo"] for row in rows}), token))
     head, _, tail = text.partition(START)
     _, _, tail = tail.partition(END)
     updated = f"{head}{START}\n{block}\n{END}{tail}"

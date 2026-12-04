@@ -1,6 +1,6 @@
 # Yasser Ameur
 
-I build a coding agent, a search engine, an event broker and a workflow engine, and fix bugs in open source libraries such as Pillow, anyio and Logfire. Computer science at EPFL, from Casablanca, living in Lausanne.
+I build a coding agent, a search engine, an event broker and a workflow engine, and fix bugs in open source libraries such as MarkItDown, Pillow, anyio and Logfire. Computer science at EPFL, from Casablanca, living in Lausanne.
 
 [yasserameur.me](https://yasserameur.me/) · [LinkedIn](https://linkedin.com/in/yasser-ameur) · [Email](mailto:yasserameur.dev@gmail.com)
 
@@ -83,13 +83,30 @@ I read library code until something does not add up, reproduce it, and send a sm
 <!-- merged:start -->
 **72 pull requests merged into 22 projects**, counted from GitHub every day.
 
-| Project | Merged |
-|---|---|
-| [flame-engine/flame](https://github.com/flame-engine/flame/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 13 |
-| [pydantic/logfire](https://github.com/pydantic/logfire/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12 |
-| [msgspec/msgspec](https://github.com/msgspec/msgspec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7 |
-| [python-pillow/Pillow](https://github.com/python-pillow/Pillow/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 5 |
-| [simolus3/drift](https://github.com/simolus3/drift/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 5 |
+| Project | Stars | Merged |
+|---|--:|--:|
+| [flame-engine/flame](https://github.com/flame-engine/flame/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 10.8k | 13 |
+| [pydantic/logfire](https://github.com/pydantic/logfire/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 4.6k | 12 |
+| [msgspec/msgspec](https://github.com/msgspec/msgspec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 4.2k | 7 |
+| [python-pillow/Pillow](https://github.com/python-pillow/Pillow/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14k | 5 |
+| [simolus3/drift](https://github.com/simolus3/drift/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 3.3k | 5 |
+| [pyodide/pyodide](https://github.com/pyodide/pyodide/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 15k | 4 |
+| [agronholm/anyio](https://github.com/agronholm/anyio/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 2.6k | 4 |
+| [rust-lang/libc](https://github.com/rust-lang/libc/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 2.7k | 3 |
+| [felangel/bloc](https://github.com/felangel/bloc/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.5k | 2 |
+| [maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.2k | 2 |
+| [tortoise/tortoise-orm](https://github.com/tortoise/tortoise-orm/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 5.6k | 2 |
+| [aio-libs/yarl](https://github.com/aio-libs/yarl/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.5k | 2 |
+| [BrianPugh/cyclopts](https://github.com/BrianPugh/cyclopts/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.3k | 2 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 199.7k | 1 |
+| [backstage/backstage](https://github.com/backstage/backstage/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 35k | 1 |
+| [openai/openai-python](https://github.com/openai/openai-python/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 32.3k | 1 |
+| [jackc/pgx](https://github.com/jackc/pgx/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14.5k | 1 |
+| [imaNNeo/fl_chart](https://github.com/imaNNeo/fl_chart/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.6k | 1 |
+| [rrousselGit/riverpod](https://github.com/rrousselGit/riverpod/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.4k | 1 |
+| [cockroachdb/pebble](https://github.com/cockroachdb/pebble/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 6.2k | 1 |
+| [maplibre/maplibre-style-spec](https://github.com/maplibre/maplibre-style-spec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 278 | 1 |
+| [dart-lang/tools](https://github.com/dart-lang/tools/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 122 | 1 |
 
 [All of them](https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur%20-user%3AYasser-Ameur%20-user%3AProject-Nexus-YR%20-user%3ASwEnt-FestivAR%20-user%3AFlowerYes&type=pullrequests).
 
@@ -104,6 +121,7 @@ Latest:
 
 A few of them:
 
+- **[MarkItDown](https://github.com/microsoft/markitdown/pull/2837)**: on Windows, an ExifTool installed in System32 was found and then discarded, so image and audio metadata was silently dropped, because the trusted folder check compared paths by exact letter case.
 - **[anyio](https://github.com/agronholm/anyio/pull/1316)**: a temporary directory cleaned up from a cancelled task stayed on disk, because the hand off to a worker thread checked for cancellation first.
 - **[Pydantic Logfire](https://github.com/pydantic/logfire/pull/2944)**: two agent conversations running on one event loop lost a tool span or attached it to the other conversation, because their hooks looked up one shared state.
 - **[Tortoise ORM](https://github.com/tortoise/tortoise-orm/pull/2423)**: with time zone support on, a datetime built from a Unix timestamp was stored off by the gap between the server's time zone and the configured one.

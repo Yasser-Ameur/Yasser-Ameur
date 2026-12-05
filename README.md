@@ -81,7 +81,7 @@ Also: [Reach](https://github.com/Yasser-Ameur/reach), which lets an AI agent dri
 I read library code until something does not add up, reproduce it, and send a small fix with a test.
 
 <!-- merged:start -->
-**72 pull requests merged into 22 projects**, counted from GitHub every day.
+**74 pull requests merged into 22 projects**, counted from GitHub every day.
 
 | Project | Stars | Merged |
 |---|--:|--:|
@@ -92,16 +92,16 @@ I read library code until something does not add up, reproduce it, and send a sm
 | [simolus3/drift](https://github.com/simolus3/drift/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 3.3k | 5 |
 | [pyodide/pyodide](https://github.com/pyodide/pyodide/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 15k | 4 |
 | [agronholm/anyio](https://github.com/agronholm/anyio/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 2.6k | 4 |
+| [BrianPugh/cyclopts](https://github.com/BrianPugh/cyclopts/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.3k | 4 |
 | [rust-lang/libc](https://github.com/rust-lang/libc/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 2.7k | 3 |
 | [felangel/bloc](https://github.com/felangel/bloc/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.5k | 2 |
-| [maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.2k | 2 |
+| [maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.3k | 2 |
 | [tortoise/tortoise-orm](https://github.com/tortoise/tortoise-orm/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 5.6k | 2 |
 | [aio-libs/yarl](https://github.com/aio-libs/yarl/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.5k | 2 |
-| [BrianPugh/cyclopts](https://github.com/BrianPugh/cyclopts/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.3k | 2 |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 199.8k | 1 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 199.9k | 1 |
 | [backstage/backstage](https://github.com/backstage/backstage/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 35k | 1 |
 | [openai/openai-python](https://github.com/openai/openai-python/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 32.3k | 1 |
-| [jackc/pgx](https://github.com/jackc/pgx/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14.5k | 1 |
+| [jackc/pgx](https://github.com/jackc/pgx/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14.6k | 1 |
 | [imaNNeo/fl_chart](https://github.com/imaNNeo/fl_chart/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.6k | 1 |
 | [rrousselGit/riverpod](https://github.com/rrousselGit/riverpod/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.4k | 1 |
 | [cockroachdb/pebble](https://github.com/cockroachdb/pebble/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 6.2k | 1 |
@@ -112,11 +112,11 @@ I read library code until something does not add up, reproduce it, and send a sm
 
 Latest:
 
+- 2026-12-05 · [BrianPugh/cyclopts#1121](https://github.com/BrianPugh/cyclopts/pull/1121) · fix: read config and env vars by command name when invoked by an alias
+- 2026-12-05 · [BrianPugh/cyclopts#1120](https://github.com/BrianPugh/cyclopts/pull/1120) · fix: name the command keys in config error messages
 - 2026-12-04 · [dart-lang/tools#2957](https://github.com/dart-lang/tools/pull/2957) · [pubspec_parse] Fix HostedDetails equality and hashCode for objects without a name
 - 2026-12-03 · [BrianPugh/cyclopts#1118](https://github.com/BrianPugh/cyclopts/pull/1118) · fix: keep the function default when a count flag is absent
 - 2026-12-03 · [BrianPugh/cyclopts#1115](https://github.com/BrianPugh/cyclopts/pull/1115) · fix: keep the value of pydantic fields declared with an alias
-- 2026-12-02 · [aio-libs/yarl#2035](https://github.com/aio-libs/yarl/pull/2035) · Order URLs with an empty path the way they compare equal
-- 2026-12-01 · [simolus3/drift#3922](https://github.com/simolus3/drift/pull/3922) · Parse CASE operands that are not a single term in sqlparser
 <!-- merged:end -->
 
 A few of them:

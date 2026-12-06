@@ -81,7 +81,7 @@ Also: [Reach](https://github.com/Yasser-Ameur/reach), which lets an AI agent dri
 I read library code until something does not add up, reproduce it, and send a small fix with a test.
 
 <!-- merged:start -->
-**74 pull requests merged into 22 projects**, counted from GitHub every day.
+**75 pull requests merged into 23 projects**, counted from GitHub every day.
 
 | Project | Stars | Merged |
 |---|--:|--:|
@@ -98,25 +98,26 @@ I read library code until something does not add up, reproduce it, and send a sm
 | [maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.3k | 2 |
 | [tortoise/tortoise-orm](https://github.com/tortoise/tortoise-orm/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 5.6k | 2 |
 | [aio-libs/yarl](https://github.com/aio-libs/yarl/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.5k | 2 |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 199.9k | 1 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 200k | 1 |
 | [backstage/backstage](https://github.com/backstage/backstage/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 35k | 1 |
 | [openai/openai-python](https://github.com/openai/openai-python/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 32.3k | 1 |
 | [jackc/pgx](https://github.com/jackc/pgx/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14.6k | 1 |
 | [imaNNeo/fl_chart](https://github.com/imaNNeo/fl_chart/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.6k | 1 |
 | [rrousselGit/riverpod](https://github.com/rrousselGit/riverpod/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.4k | 1 |
 | [cockroachdb/pebble](https://github.com/cockroachdb/pebble/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 6.2k | 1 |
-| [maplibre/maplibre-style-spec](https://github.com/maplibre/maplibre-style-spec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 278 | 1 |
+| [simolus3/sqlite3.dart](https://github.com/simolus3/sqlite3.dart/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 304 | 1 |
+| [maplibre/maplibre-style-spec](https://github.com/maplibre/maplibre-style-spec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 279 | 1 |
 | [dart-lang/tools](https://github.com/dart-lang/tools/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 122 | 1 |
 
 [All of them](https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur%20-user%3AYasser-Ameur%20-user%3AProject-Nexus-YR%20-user%3ASwEnt-FestivAR%20-user%3AFlowerYes&type=pullrequests).
 
 Latest:
 
+- 2026-12-05 · [simolus3/sqlite3.dart#452](https://github.com/simolus3/sqlite3.dart/pull/452) · Decode integers outside of 64 bits in the jsonb codec as doubles
 - 2026-12-05 · [BrianPugh/cyclopts#1121](https://github.com/BrianPugh/cyclopts/pull/1121) · fix: read config and env vars by command name when invoked by an alias
 - 2026-12-05 · [BrianPugh/cyclopts#1120](https://github.com/BrianPugh/cyclopts/pull/1120) · fix: name the command keys in config error messages
 - 2026-12-04 · [dart-lang/tools#2957](https://github.com/dart-lang/tools/pull/2957) · [pubspec_parse] Fix HostedDetails equality and hashCode for objects without a name
 - 2026-12-03 · [BrianPugh/cyclopts#1118](https://github.com/BrianPugh/cyclopts/pull/1118) · fix: keep the function default when a count flag is absent
-- 2026-12-03 · [BrianPugh/cyclopts#1115](https://github.com/BrianPugh/cyclopts/pull/1115) · fix: keep the value of pydantic fields declared with an alias
 <!-- merged:end -->
 
 A few of them:

@@ -81,16 +81,16 @@ Also: [Reach](https://github.com/Yasser-Ameur/reach), which lets an AI agent dri
 I read library code until something does not add up, reproduce it, and send a small fix with a test.
 
 <!-- merged:start -->
-**78 pull requests merged into 24 projects**, counted from GitHub every day.
+**79 pull requests merged into 24 projects**, counted from GitHub every day.
 
 | Project | Stars | Merged |
 |---|--:|--:|
 | [flame-engine/flame](https://github.com/flame-engine/flame/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 10.8k | 13 |
 | [pydantic/logfire](https://github.com/pydantic/logfire/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 4.6k | 12 |
 | [msgspec/msgspec](https://github.com/msgspec/msgspec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 4.2k | 7 |
-| [python-pillow/Pillow](https://github.com/python-pillow/Pillow/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14k | 5 |
+| [pyodide/pyodide](https://github.com/pyodide/pyodide/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 15k | 5 |
+| [python-pillow/Pillow](https://github.com/python-pillow/Pillow/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14.1k | 5 |
 | [simolus3/drift](https://github.com/simolus3/drift/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 3.3k | 5 |
-| [pyodide/pyodide](https://github.com/pyodide/pyodide/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 15k | 4 |
 | [agronholm/anyio](https://github.com/agronholm/anyio/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 2.6k | 4 |
 | [BrianPugh/cyclopts](https://github.com/BrianPugh/cyclopts/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.3k | 4 |
 | [imaNNeo/fl_chart](https://github.com/imaNNeo/fl_chart/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.6k | 3 |
@@ -99,7 +99,7 @@ I read library code until something does not add up, reproduce it, and send a sm
 | [maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.3k | 2 |
 | [tortoise/tortoise-orm](https://github.com/tortoise/tortoise-orm/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 5.6k | 2 |
 | [aio-libs/yarl](https://github.com/aio-libs/yarl/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.5k | 2 |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 200.2k | 1 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 200.4k | 1 |
 | [backstage/backstage](https://github.com/backstage/backstage/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 35k | 1 |
 | [openai/openai-python](https://github.com/openai/openai-python/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 32.3k | 1 |
 | [jackc/pgx](https://github.com/jackc/pgx/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14.6k | 1 |
@@ -114,11 +114,11 @@ I read library code until something does not add up, reproduce it, and send a sm
 
 Latest:
 
+- 2026-12-07 · [pyodide/pyodide#6589](https://github.com/pyodide/pyodide/pull/6589) · Fix relaxed_call raising TypeError for unhashable callables
 - 2026-12-07 · [dart-lang/core#1077](https://github.com/dart-lang/core/pull/1077) · [convert] Fix chunked percent decoder repeating consumed input
 - 2026-12-06 · [imaNNeo/fl_chart#2185](https://github.com/imaNNeo/fl_chart/pull/2185) · fix: Keep the sunbeam titles of a PieChart upright with a startDegreeOffset
 - 2026-12-06 · [imaNNeo/fl_chart#2186](https://github.com/imaNNeo/fl_chart/pull/2186) · fix: Ignore hidden ScatterSpots when handling touches
 - 2026-12-05 · [simolus3/sqlite3.dart#452](https://github.com/simolus3/sqlite3.dart/pull/452) · Decode integers outside of 64 bits in the jsonb codec as doubles
-- 2026-12-05 · [BrianPugh/cyclopts#1121](https://github.com/BrianPugh/cyclopts/pull/1121) · fix: read config and env vars by command name when invoked by an alias
 <!-- merged:end -->
 
 A few of them:

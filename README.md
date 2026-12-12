@@ -81,13 +81,13 @@ Also: [Reach](https://github.com/Yasser-Ameur/reach), which lets an AI agent dri
 I read library code until something does not add up, reproduce it, and send a small fix with a test.
 
 <!-- merged:start -->
-**81 pull requests merged into 24 projects**, counted from GitHub every day.
+**82 pull requests merged into 24 projects**, counted from GitHub every day.
 
 | Project | Stars | Merged |
 |---|--:|--:|
 | [flame-engine/flame](https://github.com/flame-engine/flame/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 10.8k | 15 |
 | [pydantic/logfire](https://github.com/pydantic/logfire/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 4.6k | 12 |
-| [msgspec/msgspec](https://github.com/msgspec/msgspec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 4.2k | 7 |
+| [msgspec/msgspec](https://github.com/msgspec/msgspec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 4.2k | 8 |
 | [pyodide/pyodide](https://github.com/pyodide/pyodide/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 15k | 5 |
 | [python-pillow/Pillow](https://github.com/python-pillow/Pillow/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14.1k | 5 |
 | [simolus3/drift](https://github.com/simolus3/drift/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 3.3k | 5 |
@@ -99,12 +99,12 @@ I read library code until something does not add up, reproduce it, and send a sm
 | [maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.3k | 2 |
 | [tortoise/tortoise-orm](https://github.com/tortoise/tortoise-orm/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 5.6k | 2 |
 | [aio-libs/yarl](https://github.com/aio-libs/yarl/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.5k | 2 |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 201k | 1 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 201.2k | 1 |
 | [backstage/backstage](https://github.com/backstage/backstage/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 35k | 1 |
 | [openai/openai-python](https://github.com/openai/openai-python/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 32.3k | 1 |
 | [jackc/pgx](https://github.com/jackc/pgx/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14.6k | 1 |
 | [rrousselGit/riverpod](https://github.com/rrousselGit/riverpod/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.4k | 1 |
-| [cockroachdb/pebble](https://github.com/cockroachdb/pebble/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 6.3k | 1 |
+| [cockroachdb/pebble](https://github.com/cockroachdb/pebble/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 6.2k | 1 |
 | [simolus3/sqlite3.dart](https://github.com/simolus3/sqlite3.dart/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 304 | 1 |
 | [maplibre/maplibre-style-spec](https://github.com/maplibre/maplibre-style-spec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 280 | 1 |
 | [dart-lang/tools](https://github.com/dart-lang/tools/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 123 | 1 |
@@ -114,11 +114,11 @@ I read library code until something does not add up, reproduce it, and send a sm
 
 Latest:
 
+- 2026-12-12 · [msgspec/msgspec#1392](https://github.com/msgspec/msgspec/pull/1392) · Keep structs tracked by the GC when `__post_init__` stores a container
 - 2026-12-09 · [flame-engine/flame#4303](https://github.com/flame-engine/flame/pull/4303) · fix: Use a file name safe encoding for cached network assets
 - 2026-12-09 · [flame-engine/flame#4302](https://github.com/flame-engine/flame/pull/4302) · fix: Call super.onRemove in the FlameIsolate mixins
 - 2026-12-07 · [pyodide/pyodide#6589](https://github.com/pyodide/pyodide/pull/6589) · Fix relaxed_call raising TypeError for unhashable callables
 - 2026-12-07 · [dart-lang/core#1077](https://github.com/dart-lang/core/pull/1077) · [convert] Fix chunked percent decoder repeating consumed input
-- 2026-12-06 · [imaNNeo/fl_chart#2185](https://github.com/imaNNeo/fl_chart/pull/2185) · fix: Keep the sunbeam titles of a PieChart upright with a startDegreeOffset
 <!-- merged:end -->
 
 A few of them:

@@ -81,7 +81,7 @@ Also: [Reach](https://github.com/Yasser-Ameur/reach), which lets an AI agent dri
 I read library code until something does not add up, reproduce it, and send a small fix with a test.
 
 <!-- merged:start -->
-**85 pull requests merged into 24 projects**, counted from GitHub every day.
+**86 pull requests merged into 25 projects**, counted from GitHub every day.
 
 | Project | Stars | Merged |
 |---|--:|--:|
@@ -99,9 +99,10 @@ I read library code until something does not add up, reproduce it, and send a sm
 | [maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.3k | 2 |
 | [tortoise/tortoise-orm](https://github.com/tortoise/tortoise-orm/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 5.6k | 2 |
 | [aio-libs/yarl](https://github.com/aio-libs/yarl/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.5k | 2 |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 202.1k | 1 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 202.3k | 1 |
 | [backstage/backstage](https://github.com/backstage/backstage/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 35.1k | 1 |
 | [openai/openai-python](https://github.com/openai/openai-python/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 32.4k | 1 |
+| [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 19.4k | 1 |
 | [jackc/pgx](https://github.com/jackc/pgx/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14.6k | 1 |
 | [rrousselGit/riverpod](https://github.com/rrousselGit/riverpod/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.4k | 1 |
 | [cockroachdb/pebble](https://github.com/cockroachdb/pebble/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 6.2k | 1 |
@@ -114,11 +115,11 @@ I read library code until something does not add up, reproduce it, and send a sm
 
 Latest:
 
+- 2026-12-16 · [huggingface/sentence-transformers#4563](https://github.com/huggingface/sentence-transformers/pull/4563) · [fix] Accept a one-directional False label in ParaphraseMiningEvaluator duplicates_dict
 - 2026-12-13 · [flame-engine/flame#4300](https://github.com/flame-engine/flame/pull/4300) · fix: Look up animation frames of tiles by their id
 - 2026-12-13 · [flame-engine/flame#4298](https://github.com/flame-engine/flame/pull/4298) · fix: Fade in fully transparent paints with opacityProviderOfList
 - 2026-12-13 · [flame-engine/flame#4299](https://github.com/flame-engine/flame/pull/4299) · fix: Position trimmed TexturePacker sprites from the bottom offset
 - 2026-12-12 · [msgspec/msgspec#1392](https://github.com/msgspec/msgspec/pull/1392) · Keep structs tracked by the GC when `__post_init__` stores a container
-- 2026-12-09 · [flame-engine/flame#4303](https://github.com/flame-engine/flame/pull/4303) · fix: Use a file name safe encoding for cached network assets
 <!-- merged:end -->
 
 A few of them:

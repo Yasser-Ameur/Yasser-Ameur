@@ -87,7 +87,7 @@ I read library code until something does not add up, reproduce it, and send a sm
 |---|--:|--:|
 | [flame-engine/flame](https://github.com/flame-engine/flame/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 10.8k | 18 |
 | [pydantic/logfire](https://github.com/pydantic/logfire/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 4.6k | 12 |
-| [msgspec/msgspec](https://github.com/msgspec/msgspec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 4.2k | 8 |
+| [msgspec/msgspec](https://github.com/msgspec/msgspec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 4.3k | 8 |
 | [pyodide/pyodide](https://github.com/pyodide/pyodide/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 15k | 5 |
 | [python-pillow/Pillow](https://github.com/python-pillow/Pillow/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14.1k | 5 |
 | [simolus3/drift](https://github.com/simolus3/drift/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 3.3k | 5 |
@@ -96,10 +96,10 @@ I read library code until something does not add up, reproduce it, and send a sm
 | [imaNNeo/fl_chart](https://github.com/imaNNeo/fl_chart/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.6k | 3 |
 | [rust-lang/libc](https://github.com/rust-lang/libc/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 2.7k | 3 |
 | [felangel/bloc](https://github.com/felangel/bloc/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.5k | 2 |
-| [maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.3k | 2 |
+| [maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.4k | 2 |
 | [tortoise/tortoise-orm](https://github.com/tortoise/tortoise-orm/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 5.6k | 2 |
 | [aio-libs/yarl](https://github.com/aio-libs/yarl/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.5k | 2 |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 202.4k | 1 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 202.6k | 1 |
 | [backstage/backstage](https://github.com/backstage/backstage/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 35.1k | 1 |
 | [openai/openai-python](https://github.com/openai/openai-python/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 32.4k | 1 |
 | [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 19.4k | 1 |

@@ -81,11 +81,11 @@ Also: [Reach](https://github.com/Yasser-Ameur/reach), which lets an AI agent dri
 I read library code until something does not add up, reproduce it, and send a small fix with a test.
 
 <!-- merged:start -->
-**93 pull requests merged into 28 projects**, counted from GitHub every day.
+**96 pull requests merged into 29 projects**, counted from GitHub every day.
 
 | Project | Stars | Merged |
 |---|--:|--:|
-| [flame-engine/flame](https://github.com/flame-engine/flame/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 10.8k | 18 |
+| [flame-engine/flame](https://github.com/flame-engine/flame/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 10.9k | 19 |
 | [pydantic/logfire](https://github.com/pydantic/logfire/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 4.6k | 12 |
 | [msgspec/msgspec](https://github.com/msgspec/msgspec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 4.3k | 8 |
 | [pyodide/pyodide](https://github.com/pyodide/pyodide/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 15k | 5 |
@@ -99,18 +99,19 @@ I read library code until something does not add up, reproduce it, and send a sm
 | [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.9k | 2 |
 | [felangel/bloc](https://github.com/felangel/bloc/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.5k | 2 |
 | [maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.4k | 2 |
-| [tortoise/tortoise-orm](https://github.com/tortoise/tortoise-orm/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 5.6k | 2 |
+| [thu-ml/tianshou](https://github.com/thu-ml/tianshou/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 11.1k | 2 |
+| [tortoise/tortoise-orm](https://github.com/tortoise/tortoise-orm/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 5.7k | 2 |
 | [aio-libs/yarl](https://github.com/aio-libs/yarl/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.5k | 2 |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 202.7k | 1 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 203k | 1 |
 | [backstage/backstage](https://github.com/backstage/backstage/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 35.1k | 1 |
 | [openai/openai-python](https://github.com/openai/openai-python/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 32.4k | 1 |
 | [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 19.4k | 1 |
 | [jackc/pgx](https://github.com/jackc/pgx/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14.6k | 1 |
 | [rrousselGit/riverpod](https://github.com/rrousselGit/riverpod/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.4k | 1 |
 | [cockroachdb/pebble](https://github.com/cockroachdb/pebble/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 6.2k | 1 |
-| [Farama-Foundation/Shimmy](https://github.com/Farama-Foundation/Shimmy/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 887 | 1 |
+| [Farama-Foundation/Shimmy](https://github.com/Farama-Foundation/Shimmy/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 886 | 1 |
 | [simolus3/sqlite3.dart](https://github.com/simolus3/sqlite3.dart/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 304 | 1 |
-| [maplibre/maplibre-style-spec](https://github.com/maplibre/maplibre-style-spec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 281 | 1 |
+| [maplibre/maplibre-style-spec](https://github.com/maplibre/maplibre-style-spec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 282 | 1 |
 | [dart-lang/tools](https://github.com/dart-lang/tools/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 123 | 1 |
 | [dart-lang/core](https://github.com/dart-lang/core/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 77 | 1 |
 
@@ -118,11 +119,11 @@ I read library code until something does not add up, reproduce it, and send a sm
 
 Latest:
 
+- 2026-12-20 · [thu-ml/tianshou#1381](https://github.com/thu-ml/tianshou/pull/1381) · Reject ReplayBuffer.add buffer_ids other than [0] with the documented ValueError
+- 2026-12-19 · [flame-engine/flame#4339](https://github.com/flame-engine/flame/pull/4339) · fix: Cast a single ray of raycastAll at startAngle on a partial sweep
+- 2026-12-19 · [thu-ml/tianshou#1379](https://github.com/thu-ml/tianshou/pull/1379) · Keep the OUNoise state between calls when size is a list
 - 2026-12-18 · [Farama-Foundation/MO-Gymnasium#187](https://github.com/Farama-Foundation/MO-Gymnasium/pull/187) · Fix Four Room custom mazes: column bound and unsupported shape digits
 - 2026-12-18 · [Farama-Foundation/Shimmy#180](https://github.com/Farama-Foundation/Shimmy/pull/180) · Record every constructor argument in the multi-agent dm-control EzPickle call
-- 2026-12-18 · [Farama-Foundation/MO-Gymnasium#186](https://github.com/Farama-Foundation/MO-Gymnasium/pull/186) · Pass every constructor argument to EzPickle in two envs
-- 2026-12-18 · [Farama-Foundation/MO-Gymnasium#184](https://github.com/Farama-Foundation/MO-Gymnasium/pull/184) · Fix Deep Sea Treasure float_state observation space for the mirrored map
-- 2026-12-18 · [Farama-Foundation/MO-Gymnasium#185](https://github.com/Farama-Foundation/MO-Gymnasium/pull/185) · Seed Minecart ore draws and the Four Room start cell from np_random
 <!-- merged:end -->
 
 A few of them:

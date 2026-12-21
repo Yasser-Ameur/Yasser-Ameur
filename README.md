@@ -81,7 +81,7 @@ Also: [Reach](https://github.com/Yasser-Ameur/reach), which lets an AI agent dri
 I read library code until something does not add up, reproduce it, and send a small fix with a test.
 
 <!-- merged:start -->
-**96 pull requests merged into 29 projects**, counted from GitHub every day.
+**108 pull requests merged into 32 projects**, counted from GitHub every day.
 
 | Project | Stars | Merged |
 |---|--:|--:|
@@ -91,26 +91,29 @@ I read library code until something does not add up, reproduce it, and send a sm
 | [pyodide/pyodide](https://github.com/pyodide/pyodide/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 15k | 5 |
 | [python-pillow/Pillow](https://github.com/python-pillow/Pillow/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14.1k | 5 |
 | [simolus3/drift](https://github.com/simolus3/drift/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 3.3k | 5 |
+| [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.9k | 4 |
+| [thu-ml/tianshou](https://github.com/thu-ml/tianshou/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 11.1k | 4 |
 | [agronholm/anyio](https://github.com/agronholm/anyio/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 2.6k | 4 |
 | [BrianPugh/cyclopts](https://github.com/BrianPugh/cyclopts/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.3k | 4 |
 | [Farama-Foundation/MO-Gymnasium](https://github.com/Farama-Foundation/MO-Gymnasium/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.2k | 4 |
+| [Farama-Foundation/Shimmy](https://github.com/Farama-Foundation/Shimmy/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 886 | 4 |
 | [imaNNeo/fl_chart](https://github.com/imaNNeo/fl_chart/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.6k | 3 |
 | [rust-lang/libc](https://github.com/rust-lang/libc/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 2.7k | 3 |
-| [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.9k | 2 |
 | [felangel/bloc](https://github.com/felangel/bloc/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.5k | 2 |
 | [maplibre/maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.4k | 2 |
-| [thu-ml/tianshou](https://github.com/thu-ml/tianshou/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 11.1k | 2 |
-| [tortoise/tortoise-orm](https://github.com/tortoise/tortoise-orm/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 5.7k | 2 |
+| [tortoise/tortoise-orm](https://github.com/tortoise/tortoise-orm/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 5.6k | 2 |
+| [Farama-Foundation/PettingZoo](https://github.com/Farama-Foundation/PettingZoo/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 3.6k | 2 |
+| [Farama-Foundation/Minigrid](https://github.com/Farama-Foundation/Minigrid/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 2.6k | 2 |
 | [aio-libs/yarl](https://github.com/aio-libs/yarl/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.5k | 2 |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 203k | 1 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 203.2k | 1 |
 | [backstage/backstage](https://github.com/backstage/backstage/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 35.1k | 1 |
 | [openai/openai-python](https://github.com/openai/openai-python/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 32.4k | 1 |
 | [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 19.4k | 1 |
 | [jackc/pgx](https://github.com/jackc/pgx/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14.6k | 1 |
+| [statsmodels/statsmodels](https://github.com/statsmodels/statsmodels/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 11.8k | 1 |
 | [rrousselGit/riverpod](https://github.com/rrousselGit/riverpod/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.4k | 1 |
 | [cockroachdb/pebble](https://github.com/cockroachdb/pebble/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 6.2k | 1 |
-| [Farama-Foundation/Shimmy](https://github.com/Farama-Foundation/Shimmy/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 886 | 1 |
-| [simolus3/sqlite3.dart](https://github.com/simolus3/sqlite3.dart/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 304 | 1 |
+| [simolus3/sqlite3.dart](https://github.com/simolus3/sqlite3.dart/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 303 | 1 |
 | [maplibre/maplibre-style-spec](https://github.com/maplibre/maplibre-style-spec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 282 | 1 |
 | [dart-lang/tools](https://github.com/dart-lang/tools/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 123 | 1 |
 | [dart-lang/core](https://github.com/dart-lang/core/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 77 | 1 |
@@ -119,11 +122,11 @@ I read library code until something does not add up, reproduce it, and send a sm
 
 Latest:
 
-- 2026-12-20 · [thu-ml/tianshou#1381](https://github.com/thu-ml/tianshou/pull/1381) · Reject ReplayBuffer.add buffer_ids other than [0] with the documented ValueError
-- 2026-12-19 · [flame-engine/flame#4339](https://github.com/flame-engine/flame/pull/4339) · fix: Cast a single ray of raycastAll at startAngle on a partial sweep
-- 2026-12-19 · [thu-ml/tianshou#1379](https://github.com/thu-ml/tianshou/pull/1379) · Keep the OUNoise state between calls when size is a list
-- 2026-12-18 · [Farama-Foundation/MO-Gymnasium#187](https://github.com/Farama-Foundation/MO-Gymnasium/pull/187) · Fix Four Room custom mazes: column bound and unsupported shape digits
-- 2026-12-18 · [Farama-Foundation/Shimmy#180](https://github.com/Farama-Foundation/Shimmy/pull/180) · Record every constructor argument in the multi-agent dm-control EzPickle call
+- 2026-12-21 · [Farama-Foundation/Minigrid#608](https://github.com/Farama-Foundation/Minigrid/pull/608) · Include the carried object in MiniGridEnv.hash
+- 2026-12-21 · [Farama-Foundation/Minigrid#607](https://github.com/Farama-Foundation/Minigrid/pull/607) · Keep the inner observation keys in DictObservationSpaceWrapper's space
+- 2026-12-21 · [Farama-Foundation/Shimmy#185](https://github.com/Farama-Foundation/Shimmy/pull/185) · Seed the composer environment inside dm-control wrappers on reset
+- 2026-12-21 · [Farama-Foundation/Shimmy#182](https://github.com/Farama-Foundation/Shimmy/pull/182) · Make close a no-op on an already closed dm-control environment
+- 2026-12-21 · [Farama-Foundation/Shimmy#181](https://github.com/Farama-Foundation/Shimmy/pull/181) · Fix infinite recursion when copying or pickling the gym compatibility wrappers
 <!-- merged:end -->
 
 A few of them:

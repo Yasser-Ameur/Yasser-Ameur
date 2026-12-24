@@ -33,6 +33,7 @@ OWN = ("Yasser-Ameur", "Project-Nexus-YR", "SwEnt-FestivAR", "FlowerYes")
 # such as "Add ReadStartTime to TraceBatchQueryData", so there is none.
 SKIP_REPO = re.compile(r"/awesome[-_]", re.IGNORECASE)
 LATEST = 5  # most recent merges listed under the table
+TOP = 10  # largest projects shown before the rest fold away
 START, END = "<!-- merged:start -->", "<!-- merged:end -->"
 
 
@@ -109,28 +110,43 @@ def render(rows: list[dict], starred: dict[str, int]) -> str:
     if not rows:
         raise SystemExit("no merged pull requests found: refusing to blank the section")
     per_repo = Counter(row["repo"] for row in rows)
-    # Every project, most merges first, the larger project first on a tie.
-    ranked = sorted(
-        per_repo.items(),
-        key=lambda pair: (-pair[1], -starred[pair[0]], pair[0].lower()),
+    # The most starred projects first; the rest fold away, most merges first.
+    by_stars = sorted(
+        per_repo.items(), key=lambda pair: (-starred[pair[0]], pair[0].lower())
     )
+    largest = by_stars[:TOP]
+    others = sorted(by_stars[TOP:], key=lambda pair: -pair[1])
 
     def link(repo: str) -> str:
         query = urllib.parse.quote(f"is:pr is:merged author:{USER}")
         return f"[{repo}](https://github.com/{repo}/pulls?q={query})"
 
+    head = ["| Project | Stars | Merged |", "|---|--:|--:|"]
+
+    def table(pairs: list[tuple[str, int]]) -> list[str]:
+        return head + [
+            f"| {link(repo)} | {short(starred[repo])} | {count} |"
+            for repo, count in pairs
+        ]
+
     lines = [
         (
             f"**{len(rows)} pull requests merged into {len(per_repo)} projects**, "
-            "counted from GitHub every day."
+            f"counted from GitHub every day. The {len(largest)} largest:"
         ),
         "",
-        "| Project | Stars | Merged |",
-        "|---|--:|--:|",
+        *table(largest),
     ]
-    lines += [
-        f"| {link(repo)} | {short(starred[repo])} | {count} |" for repo, count in ranked
-    ]
+    if others:
+        # GitHub renders markdown inside <details> only after a blank line.
+        lines += [
+            "",
+            f"<details><summary>{len(others)} more projects</summary>",
+            "",
+            *table(others),
+            "",
+            "</details>",
+        ]
     everything = urllib.parse.quote(
         f"is:pr is:merged author:{USER} " + " ".join(f"-user:{owner}" for owner in OWN)
     )

@@ -3,7 +3,7 @@
 # Yasser Ameur
 
 **I build systems from the ground up: a photo network, a coding agent, a search engine, an event broker.**<br>
-Computer science at EPFL. From Casablanca, living in Lausanne.
+Computer science at EPFL. Living in Lausanne.
 
 [Website](https://yasserameur.me/) · [LinkedIn](https://linkedin.com/in/yasser-ameur) · [Email](mailto:yasserameur.dev@gmail.com)
 

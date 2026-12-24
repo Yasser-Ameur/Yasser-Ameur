@@ -56,7 +56,7 @@ A single node event broker with a durable checksummed log. With fsync on every b
 <a href="https://github.com/Yasser-Ameur/flow-os"><img src="https://raw.githubusercontent.com/Yasser-Ameur/flow-os/main/docs/assets/hero-dark.png" alt="The FlowOS workflow editor with a six node order gate graph" width="100%"></a>
 
 **[FlowOS](https://github.com/Yasser-Ameur/flow-os)** · Python<br>
-Workflow automation that resumes a run after its worker dies. Its tests kill Redis and PostgreSQL mid run: a stock Redis loses about a third of acknowledged jobs, the configured one loses none.
+Workflow automation that checkpoints each batch, so a run can be resumed where it stopped. Its tests kill Redis and PostgreSQL mid run: a stock Redis loses about a third of acknowledged jobs, the configured one loses none.
 
 </td>
 <td width="50%" valign="top">

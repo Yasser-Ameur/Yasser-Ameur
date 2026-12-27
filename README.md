@@ -85,11 +85,11 @@ A few of the fixes:
 - **[Flame](https://github.com/flame-engine/flame/pull/4254)**: a hitbox removed in the same tick it moved kept colliding, because the QuadTree put it back.
 
 <!-- merged:start -->
-**114 pull requests merged into 34 projects**, counted from GitHub every day. The 10 largest:
+**115 pull requests merged into 35 projects**, counted from GitHub every day. The 10 largest:
 
 | Project | Stars | Merged |
 |---|--:|--:|
-| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 204.5k | 1 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 204.7k | 1 |
 | [backstage/backstage](https://github.com/backstage/backstage/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 35.1k | 1 |
 | [openai/openai-python](https://github.com/openai/openai-python/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 32.5k | 1 |
 | [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 19.4k | 1 |
@@ -100,7 +100,7 @@ A few of the fixes:
 | [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 13k | 7 |
 | [cfug/dio](https://github.com/cfug/dio/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.8k | 1 |
 
-<details><summary>24 more projects</summary>
+<details><summary>25 more projects</summary>
 
 | Project | Stars | Merged |
 |---|--:|--:|
@@ -124,6 +124,7 @@ A few of the fixes:
 | [statsmodels/statsmodels](https://github.com/statsmodels/statsmodels/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 11.8k | 1 |
 | [rrousselGit/riverpod](https://github.com/rrousselGit/riverpod/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.4k | 1 |
 | [cockroachdb/pebble](https://github.com/cockroachdb/pebble/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 6.2k | 1 |
+| [Farama-Foundation/Minari](https://github.com/Farama-Foundation/Minari/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.7k | 1 |
 | [simolus3/sqlite3.dart](https://github.com/simolus3/sqlite3.dart/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 304 | 1 |
 | [maplibre/maplibre-style-spec](https://github.com/maplibre/maplibre-style-spec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 283 | 1 |
 | [dart-lang/tools](https://github.com/dart-lang/tools/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 123 | 1 |
@@ -135,11 +136,11 @@ A few of the fixes:
 
 Latest:
 
+- 2026-12-26 · [Farama-Foundation/Minari#403](https://github.com/Farama-Foundation/Minari/pull/403) · Remove the dataset directory when creating a dataset fails
 - 2026-12-25 · [Farama-Foundation/Gymnasium#1967](https://github.com/Farama-Foundation/Gymnasium/pull/1967) · Fix `OffScreenViewer` segmentation rendering raising `OverflowError` on NumPy 2
 - 2026-12-25 · [Farama-Foundation/Gymnasium#1964](https://github.com/Farama-Foundation/Gymnasium/pull/1964) · Fix `VectorEnv._add_info` raising on mixed Python and NumPy bool info values
 - 2026-12-25 · [cfug/dio#2614](https://github.com/cfug/dio/pull/2614) · 🐛 Insert queryParameters before the fragment in RequestOptions.uri
 - 2026-12-24 · [Farama-Foundation/Gymnasium#1916](https://github.com/Farama-Foundation/Gymnasium/pull/1916) · Fix vector RecordVideo.render adding raw frames to the recording
-- 2026-12-23 · [Unstructured-IO/unstructured#4952](https://github.com/Unstructured-IO/unstructured/pull/4952) · fix(html): return no elements for a comment-only document
 <!-- merged:end -->
 
 ## Elsewhere

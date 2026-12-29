@@ -85,26 +85,26 @@ A few of the fixes:
 - **[Flame](https://github.com/flame-engine/flame/pull/4254)**: a hitbox removed in the same tick it moved kept colliding, because the QuadTree put it back.
 
 <!-- merged:start -->
-**115 pull requests merged into 35 projects**, counted from GitHub every day. The 10 largest:
+**116 pull requests merged into 36 projects**, counted from GitHub every day. The 10 largest:
 
 | Project | Stars | Merged |
 |---|--:|--:|
-| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 205k | 1 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 205.3k | 1 |
 | [backstage/backstage](https://github.com/backstage/backstage/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 35.1k | 1 |
 | [openai/openai-python](https://github.com/openai/openai-python/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 32.5k | 1 |
 | [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 19.4k | 1 |
-| [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 16k | 1 |
+| [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 16.1k | 1 |
 | [pyodide/pyodide](https://github.com/pyodide/pyodide/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 15k | 5 |
 | [jackc/pgx](https://github.com/jackc/pgx/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14.6k | 1 |
-| [python-pillow/Pillow](https://github.com/python-pillow/Pillow/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14.1k | 5 |
+| [python-pillow/Pillow](https://github.com/python-pillow/Pillow/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 14.2k | 5 |
 | [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 13k | 7 |
 | [cfug/dio](https://github.com/cfug/dio/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.8k | 1 |
 
-<details><summary>25 more projects</summary>
+<details><summary>26 more projects</summary>
 
 | Project | Stars | Merged |
 |---|--:|--:|
-| [flame-engine/flame](https://github.com/flame-engine/flame/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 10.8k | 19 |
+| [flame-engine/flame](https://github.com/flame-engine/flame/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 10.9k | 19 |
 | [pydantic/logfire](https://github.com/pydantic/logfire/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 4.6k | 12 |
 | [msgspec/msgspec](https://github.com/msgspec/msgspec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 4.3k | 8 |
 | [thu-ml/tianshou](https://github.com/thu-ml/tianshou/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 11.1k | 5 |
@@ -112,7 +112,7 @@ A few of the fixes:
 | [agronholm/anyio](https://github.com/agronholm/anyio/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 2.6k | 4 |
 | [BrianPugh/cyclopts](https://github.com/BrianPugh/cyclopts/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.3k | 4 |
 | [Farama-Foundation/MO-Gymnasium](https://github.com/Farama-Foundation/MO-Gymnasium/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.2k | 4 |
-| [Farama-Foundation/Shimmy](https://github.com/Farama-Foundation/Shimmy/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 883 | 4 |
+| [Farama-Foundation/Shimmy](https://github.com/Farama-Foundation/Shimmy/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 882 | 4 |
 | [imaNNeo/fl_chart](https://github.com/imaNNeo/fl_chart/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.6k | 3 |
 | [rust-lang/libc](https://github.com/rust-lang/libc/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 2.7k | 3 |
 | [felangel/bloc](https://github.com/felangel/bloc/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.5k | 2 |
@@ -121,9 +121,10 @@ A few of the fixes:
 | [Farama-Foundation/PettingZoo](https://github.com/Farama-Foundation/PettingZoo/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 3.6k | 2 |
 | [Farama-Foundation/Minigrid](https://github.com/Farama-Foundation/Minigrid/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 2.6k | 2 |
 | [aio-libs/yarl](https://github.com/aio-libs/yarl/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.5k | 2 |
-| [statsmodels/statsmodels](https://github.com/statsmodels/statsmodels/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 11.8k | 1 |
+| [statsmodels/statsmodels](https://github.com/statsmodels/statsmodels/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 11.9k | 1 |
 | [rrousselGit/riverpod](https://github.com/rrousselGit/riverpod/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.5k | 1 |
 | [cockroachdb/pebble](https://github.com/cockroachdb/pebble/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 6.2k | 1 |
+| [agronholm/typeguard](https://github.com/agronholm/typeguard/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.8k | 1 |
 | [Farama-Foundation/Minari](https://github.com/Farama-Foundation/Minari/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.7k | 1 |
 | [simolus3/sqlite3.dart](https://github.com/simolus3/sqlite3.dart/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 304 | 1 |
 | [maplibre/maplibre-style-spec](https://github.com/maplibre/maplibre-style-spec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 284 | 1 |
@@ -136,11 +137,11 @@ A few of the fixes:
 
 Latest:
 
+- 2026-12-28 · [agronholm/typeguard#651](https://github.com/agronholm/typeguard/pull/651) · Recognize generator functions with a quoted return annotation
 - 2026-12-26 · [Farama-Foundation/Minari#403](https://github.com/Farama-Foundation/Minari/pull/403) · Remove the dataset directory when creating a dataset fails
 - 2026-12-25 · [Farama-Foundation/Gymnasium#1967](https://github.com/Farama-Foundation/Gymnasium/pull/1967) · Fix `OffScreenViewer` segmentation rendering raising `OverflowError` on NumPy 2
 - 2026-12-25 · [Farama-Foundation/Gymnasium#1964](https://github.com/Farama-Foundation/Gymnasium/pull/1964) · Fix `VectorEnv._add_info` raising on mixed Python and NumPy bool info values
 - 2026-12-25 · [cfug/dio#2614](https://github.com/cfug/dio/pull/2614) · 🐛 Insert queryParameters before the fragment in RequestOptions.uri
-- 2026-12-24 · [Farama-Foundation/Gymnasium#1916](https://github.com/Farama-Foundation/Gymnasium/pull/1916) · Fix vector RecordVideo.render adding raw frames to the recording
 <!-- merged:end -->
 
 ## Elsewhere

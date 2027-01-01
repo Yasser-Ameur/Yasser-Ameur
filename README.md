@@ -85,11 +85,11 @@ A few of the fixes:
 - **[Flame](https://github.com/flame-engine/flame/pull/4254)**: a hitbox removed in the same tick it moved kept colliding, because the QuadTree put it back.
 
 <!-- merged:start -->
-**120 pull requests merged into 37 projects**, counted from GitHub every day. The 10 largest:
+**121 pull requests merged into 38 projects**, counted from GitHub every day. The 10 largest:
 
 | Project | Stars | Merged |
 |---|--:|--:|
-| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 205.7k | 1 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 205.9k | 1 |
 | [backstage/backstage](https://github.com/backstage/backstage/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 35.1k | 1 |
 | [openai/openai-python](https://github.com/openai/openai-python/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 32.5k | 1 |
 | [huggingface/sentence-transformers](https://github.com/huggingface/sentence-transformers/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 19.4k | 1 |
@@ -100,7 +100,7 @@ A few of the fixes:
 | [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 13k | 7 |
 | [cfug/dio](https://github.com/cfug/dio/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 12.8k | 1 |
 
-<details><summary>27 more projects</summary>
+<details><summary>28 more projects</summary>
 
 | Project | Stars | Merged |
 |---|--:|--:|
@@ -122,14 +122,15 @@ A few of the fixes:
 | [Farama-Foundation/Minigrid](https://github.com/Farama-Foundation/Minigrid/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 2.6k | 2 |
 | [aio-libs/yarl](https://github.com/aio-libs/yarl/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.5k | 2 |
 | [statsmodels/statsmodels](https://github.com/statsmodels/statsmodels/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 11.9k | 1 |
-| [rrousselGit/riverpod](https://github.com/rrousselGit/riverpod/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.5k | 1 |
+| [rrousselGit/riverpod](https://github.com/rrousselGit/riverpod/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 7.4k | 1 |
 | [cockroachdb/pebble](https://github.com/cockroachdb/pebble/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 6.2k | 1 |
 | [agronholm/typeguard](https://github.com/agronholm/typeguard/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.8k | 1 |
 | [Farama-Foundation/Minari](https://github.com/Farama-Foundation/Minari/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 1.7k | 1 |
 | [python-poetry/poetry-core](https://github.com/python-poetry/poetry-core/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 483 | 1 |
+| [sktime/skpro](https://github.com/sktime/skpro/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 351 | 1 |
 | [simolus3/sqlite3.dart](https://github.com/simolus3/sqlite3.dart/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 303 | 1 |
 | [maplibre/maplibre-style-spec](https://github.com/maplibre/maplibre-style-spec/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 285 | 1 |
-| [dart-lang/tools](https://github.com/dart-lang/tools/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 123 | 1 |
+| [dart-lang/tools](https://github.com/dart-lang/tools/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 124 | 1 |
 | [dart-lang/core](https://github.com/dart-lang/core/pulls?q=is%3Apr%20is%3Amerged%20author%3AYasser-Ameur) | 78 | 1 |
 
 </details>
@@ -138,11 +139,11 @@ A few of the fixes:
 
 Latest:
 
+- 2027-01-01 · [sktime/skpro#1546](https://github.com/sktime/skpro/pull/1546) · [BUG] fix NGBoostSurvival ignoring user-set natural_gradient param
 - 2026-12-30 · [python-poetry/poetry-core#1012](https://github.com/python-poetry/poetry-core/pull/1012) · constraints: fix union of a multi constraint with in/not in constraints
 - 2026-12-29 · [msgspec/msgspec#1390](https://github.com/msgspec/msgspec/pull/1390) · Sort sets of Enum members by value when order is set
 - 2026-12-29 · [Farama-Foundation/PettingZoo#1587](https://github.com/Farama-Foundation/PettingZoo/pull/1587) · Copy the AEC agents list in the parallel wrappers' step
 - 2026-12-29 · [msgspec/msgspec#1387](https://github.com/msgspec/msgspec/pull/1387) · Sort set defaults in JSON Schema output
-- 2026-12-28 · [agronholm/typeguard#651](https://github.com/agronholm/typeguard/pull/651) · Recognize generator functions with a quoted return annotation
 <!-- merged:end -->
 
 ## Elsewhere
